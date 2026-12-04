@@ -20,3 +20,4 @@ Track whether advice leads to suitable interviews, time to employment, pay, and 
 - [2026-12-01: Check the free national job exchange before paying for job leads](research/2026-12-01.md)
 - [2026-12-02: Ask a former supervisor for a specific reference letter](research/2026-12-02.md)
 - [2026-12-03: Ask a public employment counsellor for specific vacancy referrals](research/2026-12-03.md)
+- [2026-12-04: Verify a job lead with the employer before paying or sharing ID](research/2026-12-04.md)
