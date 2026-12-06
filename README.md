@@ -23,3 +23,9 @@ Track whether advice leads to suitable interviews, time to employment, pay, and 
 - [2026-12-04: Verify a job lead with the employer before paying or sharing ID](research/2026-12-04.md)
 - [2026-12-05: Give a CV one careful clarity and contact-detail check](research/2026-12-05.md)
 - [2026-12-06: Rehearse two real work examples before an interview](research/2026-12-06.md)
+
+## Support this research
+
+This research is free to use. If it helped you and you'd like to support future updates, optional ETH donations are welcome. No donation is required.
+
+Ethereum mainnet: `0x71A5A11a67C498FF83444c3608c2241Ad0C0f5F0`
