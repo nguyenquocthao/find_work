@@ -22,3 +22,4 @@ Track whether advice leads to suitable interviews, time to employment, pay, and 
 - [2026-12-03: Ask a public employment counsellor for specific vacancy referrals](research/2026-12-03.md)
 - [2026-12-04: Verify a job lead with the employer before paying or sharing ID](research/2026-12-04.md)
 - [2026-12-05: Give a CV one careful clarity and contact-detail check](research/2026-12-05.md)
+- [2026-12-06: Rehearse two real work examples before an interview](research/2026-12-06.md)
