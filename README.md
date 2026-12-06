@@ -14,6 +14,16 @@ Each entry in `research/` records one actionable finding, its source and check d
 
 Track whether advice leads to suitable interviews, time to employment, pay, and retention when evidence is available. Application count alone is not success.
 
+## Five rules for testing claims
+
+Each new research note should make these checks visible:
+
+1. **Define the outcome and who it is for.** Specify the jobseekers who may benefit and the input (time, money, or effort) and output (suitable interviews or work). Check pay, job quality, and retention too.
+2. **Check the source and its reach.** Identify who supplied the information, when, and whom it represents. Treat a social media post as a lead or hypothesis, not as proof about all jobseekers or a verified vacancy.
+3. **Separate observation from cause.** Label a claim as practical guidance, an observed association, or evidence of a causal effect. Do not promise saved effort or faster hiring without evidence for that outcome.
+4. **Check fit for Viet Nam.** State when evidence comes from another country, platform, group, or time, and what may differ for the people this project aims to help.
+5. **Make the claim revisable.** Record uncertainty, contrary evidence, and what new evidence or measured result would change the recommendation. If no useful finding passes these checks, explain what was checked instead of inventing a tip.
+
 ## Research index
 
 - [2026-11-30: Match skills and job preferences before applying](research/2026-11-30.md)
