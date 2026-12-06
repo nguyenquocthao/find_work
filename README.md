@@ -24,6 +24,17 @@ Each new research note should make these checks visible:
 4. **Check fit for Viet Nam.** State when evidence comes from another country, platform, group, or time, and what may differ for the people this project aims to help.
 5. **Make the claim revisable.** Record uncertainty, contrary evidence, and what new evidence or measured result would change the recommendation. If no useful finding passes these checks, explain what was checked instead of inventing a tip.
 
+## Try and verify it yourself
+
+Future notes include a short set of steps that readers can do on paper or an older phone:
+
+1. Open the cited source at the specified page or passage. Check the exact claim it supports, and what it does not establish.
+2. When appropriate, try the practical step with a real, independently verified opportunity. There is no need to risk an application solely to test a tip.
+3. Privately note the time and money spent and an observable result, such as a suitable interview or offer. Compare with your usual approach where feasible.
+4. Decide what result or new evidence would make you change your mind. One person's experience can help them decide what to try next; it cannot by itself prove a general causal effect.
+
+These steps may be simplified or incomplete. Readers should not publish personal details, contact strangers, or pay for a tool just to verify a note. When no recommendation is made, the note should still show how to check its source or limitation.
+
 ## Research index
 
 - [2026-11-30: Match skills and job preferences before applying](research/2026-11-30.md)
