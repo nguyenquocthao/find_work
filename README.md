@@ -44,6 +44,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-04: Verify a job lead with the employer before paying or sharing ID](research/2026-12-04.md)
 - [2026-12-05: Give a CV one careful clarity and contact-detail check](research/2026-12-05.md)
 - [2026-12-06: Rehearse two real work examples before an interview](research/2026-12-06.md)
+- [2026-12-07: Check a public job fair's online option before travelling](research/2026-12-07.md)
 
 ## Support this research
 
