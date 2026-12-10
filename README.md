@@ -47,6 +47,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-07: Check a public job fair's online option before travelling](research/2026-12-07.md)
 - [2026-12-08: Check public training support before paying for a course](research/2026-12-08.md)
 - [2026-12-09: Check commune notices for paid public work](research/2026-12-09.md)
+- [2026-12-10: Request free job counselling remotely when travel is difficult](research/2026-12-10.md)
 
 ## Support this research
 
