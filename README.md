@@ -50,6 +50,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-10: Request free job counselling remotely when travel is difficult](research/2026-12-10.md)
 - [2026-12-11: Tell the public job counsellor what happened after a referral](research/2026-12-11.md)
 - [2026-12-12: Keep a small paper record of job applications](research/2026-12-12.md)
+- [2026-12-13: Set a minimum acceptable pay range before an interview](research/2026-12-13.md)
 
 ## Support this research
 
