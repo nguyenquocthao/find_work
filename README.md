@@ -54,6 +54,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-14: Prepare one safe work sample for a relevant interview](research/2026-12-14.md)
 - [2026-12-15: Check the current unemployment reporting route before travelling](research/2026-12-15.md)
 - [2026-12-16: Look for the same skill in one other industry](research/2026-12-16.md)
+- [2026-12-17: Show a relevant skill learned outside a formal job](research/2026-12-17.md)
 
 ## Support this research
 
