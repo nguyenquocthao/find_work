@@ -55,6 +55,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-15: Check the current unemployment reporting route before travelling](research/2026-12-15.md)
 - [2026-12-16: Look for the same skill in one other industry](research/2026-12-16.md)
 - [2026-12-17: Show a relevant skill learned outside a formal job](research/2026-12-17.md)
+- [2026-12-18: Ask the public employment centre for disability-aware matching](research/2026-12-18.md)
 
 ## Support this research
 
