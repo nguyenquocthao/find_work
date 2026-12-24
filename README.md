@@ -61,6 +61,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-21: Ask what a typical workday involves before deciding a job fits](research/2026-12-21.md)
 - [2026-12-22: Compare the written job terms with what you were told](research/2026-12-22.md)
 - [2026-12-23: Older jobseekers in Hà Nội: ask about age-specific public job matching](research/2026-12-23.md)
+- [2026-12-24: Check an overseas job agency's licence before spending money](research/2026-12-24.md)
 
 ## Support this research
 
