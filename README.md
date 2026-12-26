@@ -63,6 +63,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-23: Older jobseekers in Hà Nội: ask about age-specific public job matching](research/2026-12-23.md)
 - [2026-12-24: Check an overseas job agency's licence before spending money](research/2026-12-24.md)
 - [2026-12-25: Returning from EPS or IM Japan: ask about job introductions](research/2026-12-25.md)
+- [2026-12-26: Check the deadline inside a job listing before preparing an application](research/2026-12-26.md)
 
 ## Support this research
 
