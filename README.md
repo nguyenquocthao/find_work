@@ -64,6 +64,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-24: Check an overseas job agency's licence before spending money](research/2026-12-24.md)
 - [2026-12-25: Returning from EPS or IM Japan: ask about job introductions](research/2026-12-25.md)
 - [2026-12-26: Check the deadline inside a job listing before preparing an application](research/2026-12-26.md)
+- [2026-12-27: Clarify conflicting pay figures before spending money on an application](research/2026-12-27.md)
 
 ## Support this research
 
