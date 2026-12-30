@@ -67,6 +67,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 - [2026-12-27: Clarify conflicting pay figures before spending money on an application](research/2026-12-27.md)
 - [2026-12-28: Check each stage of an employer-linked training route before enrolling](research/2026-12-28.md)
 - [2026-12-29: Check the new public job-search registration route in January](research/2026-12-29.md)
+- [2026-12-30: Check interview access before paying to travel](research/2026-12-30.md)
 
 ## Support this research
 
