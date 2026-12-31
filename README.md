@@ -37,6 +37,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 
 ## Research index
 
+- [2026-12-31: Check shift fit before preparing for a mass-hiring lead](research/2026-12-31.md)
 - [2026-11-30: Match skills and job preferences before applying](research/2026-11-30.md)
 - [2026-12-01: Check the free national job exchange before paying for job leads](research/2026-12-01.md)
 - [2026-12-02: Ask a former supervisor for a specific reference letter](research/2026-12-02.md)
