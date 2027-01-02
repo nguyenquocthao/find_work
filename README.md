@@ -37,6 +37,7 @@ These steps may be simplified or incomplete. Readers should not publish personal
 
 ## Research index
 
+- [2027-01-02: Try your existing account on HCMC's new job site](research/2027-01-02.md)
 - [2027-01-01: Check which documents are needed at the first application stage](research/2027-01-01.md)
 - [2026-12-31: Check shift fit before preparing for a mass-hiring lead](research/2026-12-31.md)
 - [2026-11-30: Match skills and job preferences before applying](research/2026-11-30.md)
